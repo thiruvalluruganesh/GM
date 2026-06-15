@@ -1,0 +1,6 @@
+{
+  "name": "GM",
+  "description": "Futuristic Glassmorphic Social Super-App containing Encrypted Chat, AR-First Camera, and an immersive Discovery Feed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
